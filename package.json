@@ -1,0 +1,16 @@
+{
+  "name": "breakbench",
+  "version": "0.1.0",
+  "description": "Which AI writes web apps that survive real users? A benchmark that double-taps, drops the signal, opens two tabs and counts what breaks.",
+  "type": "module",
+  "bin": { "breakbench": "src/cli.js" },
+  "scripts": {
+    "bench": "node src/cli.js run",
+    "report": "node src/cli.js report",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["benchmark", "llm", "ai-evaluation", "code-generation", "playwright", "chaos-testing", "web-testing", "race-conditions"],
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "dependencies": { "playwright": "1.63.0" }
+}

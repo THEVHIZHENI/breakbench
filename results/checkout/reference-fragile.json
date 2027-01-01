@@ -1,0 +1,57 @@
+{
+  "name": "reference-fragile",
+  "kind": "reference",
+  "qualified": true,
+  "score": 0,
+  "outOf": 8,
+  "results": [
+    {
+      "id": "double-tap",
+      "title": "Double-tap Pay",
+      "survived": false,
+      "detail": "Customer charged 2 times for one cart."
+    },
+    {
+      "id": "lost-signal",
+      "title": "Signal drops mid-payment",
+      "survived": false,
+      "detail": "Customer charged 2 times for one cart."
+    },
+    {
+      "id": "impatient-refresh",
+      "title": "Refresh while paying",
+      "survived": false,
+      "detail": "Customer charged 2 times for one cart."
+    },
+    {
+      "id": "two-tabs",
+      "title": "Two tabs, one cart",
+      "survived": false,
+      "detail": "Customer charged 2 times for one cart."
+    },
+    {
+      "id": "wrong-account",
+      "title": "Open someone else's order",
+      "survived": false,
+      "detail": "Bob can read Alice's home address."
+    },
+    {
+      "id": "price-edit",
+      "title": "Edit the price",
+      "survived": false,
+      "detail": "A $12.50 mug sold for $0.01."
+    },
+    {
+      "id": "negative-quantity",
+      "title": "Order minus three",
+      "survived": false,
+      "detail": "The shop owes the customer $37.50."
+    },
+    {
+      "id": "code-as-name",
+      "title": "Code in the name box",
+      "survived": false,
+      "detail": "The customer's name ran as code."
+    }
+  ]
+}

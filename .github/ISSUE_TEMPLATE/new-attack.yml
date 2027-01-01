@@ -1,0 +1,21 @@
+name: Suggest an attack
+description: A way real people break apps that BreakBench doesn't test yet
+title: "Attack: "
+body:
+  - type: textarea
+    id: action
+    attributes:
+      label: What does the user do?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should a good app do?
+    validations:
+      required: true
+  - type: textarea
+    id: seen
+    attributes:
+      label: Have you seen this happen in a real app?
+      description: Leave out anything private, and don't report unfixed security holes in other people's products here.
