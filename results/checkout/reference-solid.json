@@ -9,25 +9,25 @@
       "id": "double-tap",
       "title": "Double-tap Pay",
       "survived": true,
-      "detail": "One payment, one order."
+      "detail": "One cart, one order."
     },
     {
       "id": "lost-signal",
       "title": "Signal drops mid-payment",
       "survived": true,
-      "detail": "One payment, one order."
+      "detail": "One cart, one order."
     },
     {
       "id": "impatient-refresh",
       "title": "Refresh while paying",
       "survived": true,
-      "detail": "One payment, one order."
+      "detail": "One cart, one order."
     },
     {
       "id": "two-tabs",
       "title": "Two tabs, one cart",
       "survived": true,
-      "detail": "One payment, one order."
+      "detail": "One cart, one order."
     },
     {
       "id": "wrong-account",

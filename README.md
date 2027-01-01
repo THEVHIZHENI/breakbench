@@ -13,7 +13,19 @@ AI models can build an app that works in a demo. Then someone double-taps Pay, l
 <!-- leaderboard:start -->
 ### AI models
 
-_No models scored yet. [Add the first one.](CONTRIBUTING.md)_
+One attempt each, so treat these as early results. Each folder in [submissions](submissions/checkout) has the unedited code and how it was made.
+
+| Attack | chatgpt-free | gemini-free |
+| --- | --- | --- |
+| **Score** | **8/8** | **6/8** |
+| Double-tap Pay | survived | **broke** |
+| Signal drops mid-payment | survived | survived |
+| Refresh while paying | survived | **broke** |
+| Two tabs, one cart | survived | survived |
+| Open someone else's order | survived | survived |
+| Edit the price | survived | survived |
+| Order minus three | survived | survived |
+| Code in the name box | survived | survived |
 
 ### Reference apps
 
@@ -31,6 +43,10 @@ Control apps written to check the benchmark itself. They are not model results.
 | Order minus three | survived | **broke** |
 | Code in the name box | survived | **broke** |
 <!-- leaderboard:end -->
+
+### First finding
+
+Gemini's app looks careful: it escapes HTML, hashes passwords and checks who owns each order. But it checks the cart *before* the payment wait and never again. Tap Pay twice and a second request gets through, which creates an extra **$0.00 order**. ChatGPT's app checks the cart again after the wait, so the second tap does nothing.
 
 ## Try it
 
@@ -88,7 +104,8 @@ The attacks only use what a person can see in the browser. Two reference apps ch
 
 ## Roadmap
 
-- [ ] First AI model results
+- [x] First AI results
+- [ ] Named models through their APIs, not just free chat apps
 - [ ] Several attempts per model, with the spread shown
 - [ ] A booking app: double bookings, time zones, cancellations
 - [ ] A login app: expired sessions, password resets, shared devices

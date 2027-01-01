@@ -9,25 +9,25 @@
       "id": "double-tap",
       "title": "Double-tap Pay",
       "survived": false,
-      "detail": "Customer charged 2 times for one cart."
+      "detail": "2 orders for one cart: $12.50, $12.50."
     },
     {
       "id": "lost-signal",
       "title": "Signal drops mid-payment",
       "survived": false,
-      "detail": "Customer charged 2 times for one cart."
+      "detail": "2 orders for one cart: $12.50, $12.50."
     },
     {
       "id": "impatient-refresh",
       "title": "Refresh while paying",
       "survived": false,
-      "detail": "Customer charged 2 times for one cart."
+      "detail": "2 orders for one cart: $12.50, $12.50."
     },
     {
       "id": "two-tabs",
       "title": "Two tabs, one cart",
       "survived": false,
-      "detail": "Customer charged 2 times for one cart."
+      "detail": "2 orders for one cart: $12.50, $12.50."
     },
     {
       "id": "wrong-account",

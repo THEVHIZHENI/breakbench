@@ -27,6 +27,8 @@ If an attack can't finish, it is recorded as "no result" and earns no point. Rea
 - **One attempt varies.** The same model can give different code each time. Treat a single score as an anecdote until multi-attempt results are in.
 - **Timing.** Some attacks depend on a 300 ms payment delay. A very slow machine could change a result.
 - **Public attacks.** Models may eventually train on this repository. New attacks and apps will be needed.
+- **Orders, not charges.** The payment is simulated, so the benchmark counts orders. An app could call a real payment provider twice and still show one order, and that would not be caught yet.
+- **Free chat apps hide the model.** Results named `-free` used the default settings of a public chat app, which doesn't say exactly which model answered.
 - **Equal weights.** Leaking an address and accepting -3 mugs both cost one point.
 - **Price edits** only change fields whose names look like a price, such as `total` or `amount`.
 - **Three of the attacks are deliberate tampering or snooping**, not accidents: editing the price, opening another person's order and entering code as a name.

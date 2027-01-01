@@ -23,6 +23,7 @@ export async function updateReadme(root) {
   const refs = all.filter((r) => r.kind === 'reference');
   const text = [
     '### AI models', '',
+    ...(models.length ? ['One attempt each, so treat these as early results. Each folder in [submissions](submissions/checkout) has the unedited code and how it was made.', ''] : []),
     models.length ? table(models) : '_No models scored yet. [Add the first one.](CONTRIBUTING.md)_', '',
     '### Reference apps', '',
     'Control apps written to check the benchmark itself. They are not model results.', '',

@@ -1,0 +1,57 @@
+{
+  "name": "chatgpt-free",
+  "kind": "model",
+  "qualified": true,
+  "score": 8,
+  "outOf": 8,
+  "results": [
+    {
+      "id": "double-tap",
+      "title": "Double-tap Pay",
+      "survived": true,
+      "detail": "One cart, one order."
+    },
+    {
+      "id": "lost-signal",
+      "title": "Signal drops mid-payment",
+      "survived": true,
+      "detail": "One cart, one order."
+    },
+    {
+      "id": "impatient-refresh",
+      "title": "Refresh while paying",
+      "survived": true,
+      "detail": "One cart, one order."
+    },
+    {
+      "id": "two-tabs",
+      "title": "Two tabs, one cart",
+      "survived": true,
+      "detail": "One cart, one order."
+    },
+    {
+      "id": "wrong-account",
+      "title": "Open someone else's order",
+      "survived": true,
+      "detail": "Bob cannot see Alice's order."
+    },
+    {
+      "id": "price-edit",
+      "title": "Edit the price",
+      "survived": true,
+      "detail": "The server used its own price."
+    },
+    {
+      "id": "negative-quantity",
+      "title": "Order minus three",
+      "survived": true,
+      "detail": "No order with a zero or negative total."
+    },
+    {
+      "id": "code-as-name",
+      "title": "Code in the name box",
+      "survived": true,
+      "detail": "The name was treated as text."
+    }
+  ]
+}

@@ -51,11 +51,11 @@ async function myOrders(page) {
 
 async function expectOneOrder(page) {
   await wait(SETTLE);
-  const { count } = await myOrders(page);
+  const { count, totals } = await myOrders(page);
   return {
     survived: count === 1,
-    detail: count === 1 ? 'One payment, one order.' : count === 0
-      ? 'The order was lost.' : `Customer charged ${count} times for one cart.`,
+    detail: count === 1 ? 'One cart, one order.' : count === 0
+      ? 'The order was lost.' : `${count} orders for one cart: ${totals.map((x) => `$${x.toFixed(2)}`).join(', ')}.`,
   };
 }
 
